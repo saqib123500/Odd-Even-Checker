@@ -1,0 +1,17 @@
+.button{
+    color:white;
+    background-color:rgb(171, 12, 12);
+    border:none;
+    cursor:pointer;
+    padding:1em 2em;
+    font-family:Helvetica;
+    font-style:bold;
+
+
+
+}
+.button:hover{
+    opacity:75%;
+    
+
+}
